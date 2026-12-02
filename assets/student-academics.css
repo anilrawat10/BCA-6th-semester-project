@@ -1,0 +1,38 @@
+.academic-summary-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid #eeeeee;
+    height: 100%;
+}
+
+.academic-summary-card span {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.academic-summary-card h3,
+.academic-summary-card h4 {
+    margin-top: 8px;
+    margin-bottom: 0;
+    font-weight: 700;
+}
+
+.attendance-progress {
+    height: 24px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.table th {
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}

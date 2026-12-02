@@ -1,0 +1,85 @@
+# Environment files
+.env
+.env.*
+
+# Uploaded files
+/uploads/*
+!/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# AI models
+ai-service/models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Python virtual environment
+ai-service/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+ai-service/.env
+
+# Machine learning model
+ai-service/models/*.pkl
+
+# Logs
+*.log
+
+
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+ai-service/venv/
+
+# AI models
+*.pkl
+
+# Logs
+*.log
+logs/
+
+# Uploads
+uploads/students/*
+uploads/documents/*
+uploads/assignments/*
+uploads/notices/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Database dumps containing real data
+*.sql.bak

@@ -1,0 +1,137 @@
+.student-stat-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.2s ease;
+}
+
+.student-stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.student-stat-card h3 {
+    margin: 4px 0;
+    font-weight: 700;
+}
+
+.stat-label {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.stat-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.stat-icon.attendance {
+    background: #e8f7ef;
+}
+
+.stat-icon.fees {
+    background: #fff4df;
+}
+
+.stat-icon.exams {
+    background: #e7f3ff;
+}
+
+.stat-icon.assignments {
+    background: #f1eaff;
+}
+
+.routine-item,
+.result-item,
+.assignment-item,
+.notice-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.routine-item:last-child,
+.result-item:last-child,
+.assignment-item:last-child,
+.notice-item:last-child {
+    border-bottom: none;
+}
+
+.notice-item {
+    gap: 10px;
+}
+
+.notice-item a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.notice-item small {
+    color: #6c757d;
+}
+
+.ai-insight-card {
+    display: flex;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 14px;
+    background: #f8fafb;
+    height: 100%;
+}
+
+.ai-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dff7f5;
+    font-size: 20px;
+}
+
+.ai-insight-card h6 {
+    margin-bottom: 4px;
+}
+
+.ai-insight-card strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.quick-action {
+    min-height: 90px;
+    border: 1px solid #e5e5e5;
+    border-radius: 14px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    text-decoration: none;
+    color: #212529;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.quick-action:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.quick-action i {
+    font-size: 23px;
+}
